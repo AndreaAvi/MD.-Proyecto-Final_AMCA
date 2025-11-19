@@ -1,8 +1,8 @@
 # =============================================================================
-# MINERÍA DE DATOS. PROYECTO: SCRIPT SOM.
+# MINERÍA DE DATOS. PROYECTO: SCRIPT K-MEANS.
 # Autora: Andrea M. Cáceres Avitia
 # Fecha: 19 Noviembre 2024
-# Descripción: Script que ejecuta el análisis SOM con Grid Search.
+# Descripción: Script que ejecuta el análisis K-MEANS con Grid Search.
 # Mejor silhouette: 0.35544
 # =============================================================================
 
@@ -70,4 +70,5 @@ for k in kmeans_k:
 
 print("\n--- GANADOR K-MEANS ---")
 print(f"Mejor Score: {best_score:.5f}")
+
 print(f"Mejores Parámetros: {best_params}")
